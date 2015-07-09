@@ -2,4 +2,5 @@ A trigger encodes information about how to proceed down with the wizard on the w
 
 ### TRIGGER SPECIFICATION FIELDS
 
-+ `id [Integer]` - ?
++ `content [string]` - The label of the button (Assumes, of course, that the trigger is displayed in the form of a button.)
++ `target [string]` - The ID of the node that should be displayed when you click on a button. (Assuming the trigger is displayed in the form of a button.)
