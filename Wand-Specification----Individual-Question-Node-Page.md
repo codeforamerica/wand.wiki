@@ -49,6 +49,6 @@ This document lays out the specification requirements for building an individual
     "type": "pickOne",
     "triggers": []
   }
-]}
+]
 ```
 
