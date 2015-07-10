@@ -6,3 +6,4 @@ A trigger encodes information about how to proceed down with the wizard on the w
 
 + `content [string]` - The label of the button (Assumes, of course, that the trigger is displayed in the form of a button.)
 + `target [string]` - The ID of the node that should be displayed when you click on a button. (Assuming the trigger is displayed in the form of a button.)
++ `isVisibile? [expression?]` - Maybe a dynamic expression that can be evaluated on the fly? Could we use the result of an API to show this or not? 
