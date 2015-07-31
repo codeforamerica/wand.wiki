@@ -15,6 +15,7 @@
 + restart/reset
 + next/previous 
 + tree visualization / "progress bar"
++ Character limit on certain elements? (e.g. tooltips limited to 140 characters)
 + Final results view
   + summary of answers/responses
 + wand description
