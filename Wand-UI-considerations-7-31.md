@@ -17,6 +17,8 @@
 + tree visualization / "progress bar"
 + Final results view
   + summary of answers/responses
++ wand description
++ wand start button
 
 ## Interactions
 + Auto-scroll to current question, without obscuring previous questions
