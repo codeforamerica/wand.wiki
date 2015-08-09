@@ -6,7 +6,7 @@
  - [ ] A way to validate the Wand Specifications
  - [ ] Be able to load specs from many places: Github gists, external JSON, internal JSON whatever.
  - We should be able to replicate the wizards/guides from all 2014 Wizards built by Fellowship Teams
-    - [ ] Sherpa
+    - [ ] Atlas PGH
     - [ ] Miami-Dade County's STEP guide
     - [ ] Richmond's Pre-screening Wizards
     - [ ] ABQ's Financial readiness guide
